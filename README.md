@@ -1,84 +1,25 @@
-<div align="center">
-    <img src="assets/banner.png" width="800px" />
-</div>
-
-<div align="center">
-
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
-[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-1.3.3-brightgreen)](https://developer.android.com/jetpack/androidx/versions/all-channel)
-[![Forks](https://img.shields.io/github/forks/solana-mobile/Minty-fresh)](https://github.com/solana-mobile/Minty-fresh/network)
-[![Stars](https://img.shields.io/github/stars/solana-mobile/Minty-fresh)](https://github.com/solana-mobile/Minty-fresh/stargazers)
-[![Issues](https://img.shields.io/github/issues/solana-mobile/Minty-fresh)](https://github.com/solana-mobile/Minty-fresh/issues)
-[![License](https://img.shields.io/github/license/solana-mobile/Minty-fresh)](https://github.com/solana-mobile/Minty-fresh/blob/main/LICENSE.md)
-[![Release (latest by date)](https://img.shields.io/github/v/release/solana-mobile/Minty-fresh)](https://github.com/solana-mobile/Minty-fresh/releases/latest)
-[![Follow us](https://img.shields.io/twitter/url?label=follow&style=social&url=https%3A%2F%2Ftwitter.com%2Fsolanamobile)](https://twitter.com/solanamobile)
-
-</div>
-
 # Minty Fresh
 
-Mint NFTs directly from images on your phone with just a few taps!
+> [!WARNING]
+> **This repository is deprecated and no longer maintained.**
+>
+> Use the templates at **[templates.solanamobile.com](https://templates.solanamobile.com)** instead.
 
-<!-- This would be a great place to include our store download badge -->
+## Migrating
 
-## Take a Look 
+Minty Fresh was a Kotlin and Jetpack Compose app for minting NFTs from photos on Android. It is built on old versions of Kotlin, Compose and Mobile Wallet Adapter and no longer reflects current practice.
 
-<div style="display: flex;">
-    <img src="assets/screen1.png" width="22%">
-    &nbsp;<img src="assets/screen2.png" width="22%">
-    &nbsp;<img src="assets/screen3.png" width="22%">
-    &nbsp;<img src="assets/screen4.png" width="22%">
-</div>
+For a maintained Kotlin starting point use **[Kotlin Compose Minimal](https://templates.solanamobile.com/templates/mobile/kotlin-compose-minimal)**, which comes with Mobile Wallet Adapter wired up.
 
-## Technologies
+Create a project from it with the Solana Mobile CLI:
 
-Minty Fresh is built using 100% native Kotlin Android code, and is meant to demonstrate a best-in-breed implementation of native mobile dApp. Some implementation highlights:
-
-- Extensive use of [Mobile Wallet Adapter](https://github.com/solana-mobile/mobile-wallet-adapter)
-- 100% Jetpack Compose UI w/ Material 3
-- Coroutines with Flow & StateFlow
-- Multi-module app
-- Hilt Dependency Injection
-- Room local database
-
-## Building & Running
-
-```shell
-git clone git@github.com:solana-mobile/Minty-fresh.git
-cd Minty-fresh
+```sh
+npx solana-mobile@latest create --template gh:solana-mobile/templates/mobile/kotlin-compose-minimal
 ```
 
-When opening the project in Android Studio, be sure to select the `build.gradle.kts` file from the project root.
+Browse all templates and find the matching command for each one at [templates.solanamobile.com](https://templates.solanamobile.com).
 
-## Implementation Overview
+## Documentation
 
-Minty Fresh is a multi-module Android application, which means that the source code is broken up into logical code packages that variously depend on each other. 
-
-Roughly speaking, the modules are separated out based on "layers" of app logic, e.g.; UI modules, business logic, networking/data storage modules and the like.
-
-The following is a module dependency diagram, showing the modules that exist in the app and how they depend on each other:
-
-<img src="assets/MintyFreshModuleOverview.png" width="800">
-
-Each module in the application has its own readme file, which is linked here:
-
-### App & Screen Modules
-
-- [Root Application module](app)
-- [Photo selection "gallery"](ui/gallery)
-- ["My Mints" Screens](ui/mymints)
-- [NFT minting screen](ui/nftMint)
-- [Wallet Connect Button](ui/walletConnectButton)
-- [Shared composable](ui/commonComposable)
-
-### Logic Modules
-
-- [NFT minting logic](libs/mintycore)
-- [Persistence/local storage](libs/persistence)
-- [Networking interfaces](libs/networkInterface)
-- [Networking implementation](libs/networkInterfaceImpl)
-- [Network interface bindings](libs/networkConfigs)
-
-## License
-
-[Apache 2.0](https://github.com/solana-mobile/Minty-fresh/blob/main/LICENSE.md)
+- [Solana Mobile docs](https://docs.solanamobile.com)
+- [Kotlin development setup](https://docs.solanamobile.com/get-started/kotlin/installation)
